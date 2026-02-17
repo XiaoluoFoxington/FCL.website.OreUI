@@ -1,8 +1,15 @@
 .oreui-btn {
     cursor: pointer;
     height: 40px;
-    text-align: center;
     margin: 6px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border_box;
+}
+
+.oreui-btn-block {
+  display: flex;
 }
 
 .oreui-btn-normal {
@@ -21,7 +28,7 @@
 .oreui-btn-normal:active {
     background-color: #B1B2B5;
     box-shadow: inset 3px 3px rgba(255, 255, 255, 0.8), inset -3px -3px rgba(255, 255, 255, 0.6);
-    height: 36px;
+    height: 40px;
     margin-top: 10px;
     padding-bottom: 2px;
 }
@@ -42,7 +49,7 @@
 .oreui-btn-green:active {
     background-color: #1D4D13;
     box-shadow: inset 3px 3px rgba(255, 255, 255, 0.4), inset -3px -3px rgba(255, 255, 255, 0.3);
-    height: 36px;
+    height: 40px;
     margin-top: 10px;
     padding-bottom: 2px;
 }
