@@ -381,7 +381,7 @@ export async function loadSelector(options) {
 
     const originalText = `${displayName}`;
     link.textContent = originalText;
-    link.className = 'mdui-btn mdui-btn-block mdui-btn-raised mdui-ripple';
+    link.className = 'oreui-btn oreui-btn-normal oreui-btn-block';
     link.target = '_blank';
     
     // 存储原始文本和倒计时延迟时间
